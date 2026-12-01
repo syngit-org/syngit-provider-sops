@@ -3,7 +3,7 @@ module github.com/syngit-org/syngit-provider-sops
 go 1.27.3
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/getsops/sops/v3 v3.13.3
 	k8s.io/api v0.37.1
 	k8s.io/apimachinery v0.37.1
